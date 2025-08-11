@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký</title>
+</head>
+<body>
+    <Form action="https:/api-gateway.fullstack.edu.vn/action_page.php" method="post">
+        <table border="1" width="100%">
+            <Thead>
+                <th colspan="2"> ĐĂNG KÝ </th>
+            </Thead>
+             <tbody>
+                <Tr>
+                    <Td><Label for="lbl-fullname">Full name:</Label> </Td>
+                    <Td><Input type="text" id="lbl-fullname" name="fullname" placeholder="Nhập fullname" /></Td>   
+                </Tr>
+                <Tr>
+                    <Td><Label for="lbl-username">Username:</Label> </Td>
+                    <Td><Input type="text" id="lbl-username" name="username" placeholder="Nhập tên" /></Td>   
+                </Tr>
+                 <Tr>
+                    <Td><Label for="lbl-password">Password:</Label> </Td>
+                    <Td><Input type="password" id="lbl-password" name="password" placeholder="Nhập mật khẩu" /></Td>   
+                </Tr>
+                <Tr>
+                    <Td><Label for="lbl-repeatpassword">Nhập lại password:</Label> </Td>
+                    <Td><Input type="repeatpassword" id="lbl-repeatpassword" name="password" placeholder="Nhập lại mật khẩu" /></Td>   
+                </Tr>
+                <Tr>
+                    <Td><Label>Giới tính:</Label></td><br>
+                    <td>
+                        <Input type="radio" name="gender" value="male" /> Nam
+                        <Input type="radio" name="gender" value="female" /> Nữ
+                    </Td>   
+                </Tr>
+                <Tr>
+                    <Td><Label for="lbl-birthday">Ngày sinh:</Label> </Td>
+                    <Td><select name="lbl-birthday" id="lbl-birthday">
+                            <Option value="1" checked>Ngày 1</Option>
+                        </select>
+                        <select name="lbl-birthday" id="lbl-birthday">
+                            <Option value="2" checked>Tháng 1</Option>
+                        </select>
+                         <select name="lbl-birthday" id="lbl-birthday">
+                            <Option value="3" checked>Năm 2025</Option>
+                        </select>  
+                    </td>
+                </Tr>
+                <Tr>
+                    <Td><Label for="lbl-address">Địa chỉ:</Label> </Td>
+                    <Td><textarea name="lbl-address" id="lbl-address"></textarea></Td>   
+                </Tr>
+                <tr>
+                    <Td><label for="lbl-avatar">Avatar:</label></Td>
+                    <td><input type="file" id="lbl-avatar" name="avatar"/></td>
+                </tr>
+                <Tr>
+                    <Td><Label>Sở thích:</Label></td><br>
+                    <td>
+                        <Input type="radio" name="interest" value="watchtv" /> Xem phim
+                        <Input type="radio" name="interest" value="sport" /> Thể thao
+                        <Input type="radio" name="interest" value="Web"/> Web
+                    </Td>   
+                </Tr>
+                <tr>
+                    <th colspan="2"><Button type="reset">Reset</Button>
+                        <Button type="submit">OK</Button>          
+                    </th>
+                </tr>    
+            </tbody>    
+        </table>
+    </Form>  
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form liên hệ nhiều bước</title>
+</head>
+    <h1>Form liên hệ nhiều bước</h1>
+    <Form action="https:/api-gateway.fullstack.edu.vn/action_page.php" method="post">
+        <span>
+            <Fieldset>
+                <legend> Thông tin cá nhân</legend>
+                <Label for="lbl-fullname">Họ tên:</Label>
+                <Input type="text" id="lbl-fullname" name="fullname"/>
+                <br>
+                <Label for="lbl-email">Email:</Label>
+                <Input type="email" id="lbl-email" name="email"/>
+                <br>
+                <Label for="lbl-phonenumber">Số điện thoại:</Label>
+                <Input type="number" id="lbl-phonenumber" name="phonenumber"/>
+            </Fieldset>
+        </span>
+        <span>
+            <Fieldset>
+                <Legend>Thông tin yêu cầu</Legend>
+                <Label for="request">Loại yêu cầu:</Label>
+                <Select name="request" id="request">
+                    <Option value="1" checked >Hỗ trợ kỹ thuật</Option>
+                </Select> <br>
+                <Label for="message">Mô tả:</Label><br>
+                <textarea name="message" id="message"></textarea>
+                <br>
+            </Fieldset>
+        <span>
+            <Fieldset>
+                <Legend>Thông tin bổ sung</Legend>
+                <Label>
+                    <Input type="checkbox" name="giveemail" value="giveemail">Nhận email khuyến mãi
+                </Label>
+                <Br>
+                <label> Cách liên hệ:</label>
+                <Label>
+                    <Input type="radio" name="contact" value="Email"/>Email
+                    <Input type="radio" name="contact" value="phone"/>Điện thoại
+                 </Label>
+            </Fieldset>
+        </span>
+        <Button type="submit">Gửi thông tin</Button>
+    </Form>
+</body>
+</html>

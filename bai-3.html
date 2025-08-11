@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form khảo sát ý kiến</title>
+</head>
+<body>
+    <h1>Form khảo sát ý kiến</h1>
+    <form action="https:/api-gateway.fullstack.edu.vn/action_page.php" method="post">
+        <Div>
+            <Label for="lbl-fullname">Họ tên:</Label>
+            <Input type="test" id="lbl-fullname" name="fullname"/>
+        </Div>
+        <Div>
+            <Label for="lbl-satisfied">Mức độ hài lòng:</Label>
+            <Input type="range" id="lbl-satisfied" name="satisfied"/>
+        </Div>
+        <Div>
+            <Label for="lbl-time">Thời gian liên hệ:</Label>
+            <Input type="time" id="lbl-time" name="time"/>
+        </Div>
+            <label> Kênh thông tin:</label>
+            <label>
+                <input type="checkbox" name="channel" value="facebook"/> Facebook
+            </label>
+            <label>
+                <input type="checkbox" name="channel" value="YouTube"/>YouTube
+            </label>
+            <label>
+                <input type="checkbox" name="channel" value="Website"/>Website
+            </label>
+        <Div>
+            <Label for="message">Góp ý khác:</Label><br>
+            <textarea name="message" id="message"></textarea>
+        </Div>
+        <Button type="submit">Gửi</Button>
+    </form>
+</body>
+</html>

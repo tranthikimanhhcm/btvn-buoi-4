@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Login </title>
+</head>
+<body>
+    <Form action="https:/api-gateway.fullstack.edu.vn/action_page.php" method="post">
+        <Table border="1" width="100%" cellspacing="0" cellpadding="10">
+            <thead>
+                <th colspan="2"> Novell Servives Login </th>
+            </thead>
+            <tbody>
+                <Tr>
+                    <Td><Label for="lbl-fullname">Username:</Label> </Td>
+                    <Td><Input type="text" id="lbl-fullname" name="fullname" /></Td>   
+                </Tr>
+                 <Tr>
+                    <Td><Label for="lbl-password">Password:</Label> </Td>
+                    <Td><Input type="password" id="lbl-password" name="password"/></Td>   
+                </Tr>
+                <Tr>
+                    <Td><Label for="province">City of<br>employment:</Label> </Td>
+                    <Td><input type="text" id="province" name="province"/></Td>   
+                </Tr>
+                <Tr>
+                    <Td><Label for="lbl-webserver">Web Sever</Label> </Td>
+                    <Td><select name="lbl-webserver" id="lbl-webserver">  
+                            <option value="0"> -- Choose a server -- </option>
+                    </Td> 
+                </Tr>
+                <Tr>
+                    <Td><Label for="province">Please specify<br>your role:</Label> <br></td>
+                    <td>
+                        <Input type="radio" name="role" value="admin"/>Admin <br>
+                        <Input type="radio" name="role" value="Engineer"/>Engineer <br>
+                        <Input type="radio" name="role" value="Manager"/>Manager <br>
+                        <Input type="radio" name="role" value="Guest"/>Guest <br>
+                    </Td>
+                </Tr>
+                <Tr>
+                    <Td><Label> Single Sign-on <br>to the following:</Label></Td>
+                    <td>
+
+                        <Input type="checkbox" name="following" value="mail"/>Mail <br>
+                        <Input type="checkbox" name="following" value="Payroll"/>Payroll <br>
+                        <Input type="checkbox" name="following" value="Self-service"/>Self-Service <br>
+                    </Td>
+                </Tr>
+                <tr>
+                    <th colspan="2"><Button type="submit">Login</Button>
+                                    <Button type="reset">Reset</Button>
+                    </th>
+                </tr>
+            </tbody> 
+        </Table>  
+    </form>
+</body>        
+</html>    

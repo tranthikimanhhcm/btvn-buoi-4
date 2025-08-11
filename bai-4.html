@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form đăng nhập +2FA</title>
+</head>
+<body>
+    <H1>Form đăng nhập +2FA</H1>
+    <Form action="https:/api-gateway.fullstack.edu.vn/action_page.php" method="post">
+        <Div>
+            <label for="lbl-email">Email:</label>
+            <input type="email" id="lbl-email" name="email">
+        </Div>
+        <Div>
+            <label for="lbl-password">Mật khẩu:</label>
+            <input type="password" id="lbl-password" name="password">
+        </Div>
+        <Div>
+            <label for="lbl-otp">Mã OTP:</label>
+            <input type="number" id="lbl-otp" name="otp">
+        </Div>
+        <Button type="submit"> Đăng nhập</Button>
+        <Button type="reset"> Xóa</Button>
+    </Form>    
+</body>
+</html>
